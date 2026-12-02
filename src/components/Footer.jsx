@@ -1,5 +1,5 @@
-import React from 'react';
-import { siteConfig } from '../config/site';
+import React from "react";
+import { siteConfig } from "../config/site";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -8,10 +8,9 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-content">
         <div>
-          <strong>{siteConfig.identity.fullName}</strong> — {siteConfig.identity.profession}
-          <div style={{ marginTop: "0.2rem" }}>
-            Swat, Khyber Pakhtunkhwa, Pakistan
-          </div>
+          <strong>{siteConfig.identity.fullName}</strong> —{" "}
+          {siteConfig.identity.profession}
+          <div style={{ marginTop: "0.2rem" }}>Islamabad, Pakistan</div>
         </div>
 
         <div className="footer-links">
