@@ -1,8 +1,14 @@
-import React, { useState } from 'react';
-import { siteConfig } from '../config/site';
-import MagneticButton from './MagneticButton';
-import { ArrowRight, Download, Mail, Terminal, ChevronDown } from 'lucide-react';
-import { motion } from 'framer-motion';
+import React, { useState } from "react";
+import { siteConfig } from "../config/site";
+import MagneticButton from "./MagneticButton";
+import {
+  ArrowRight,
+  Download,
+  Mail,
+  Terminal,
+  ChevronDown,
+} from "lucide-react";
+import { motion } from "framer-motion";
 
 export default function Hero() {
   const { identity, metrics } = siteConfig;
@@ -22,7 +28,7 @@ export default function Hero() {
           >
             <span>HELLO, I'M</span>
             <span className="eyebrow-divider">•</span>
-            <span style={{ color: 'var(--accent)' }}>AI/ML ENGINEER</span>
+            <span style={{ color: "var(--accent)" }}>AI/ML ENGINEER</span>
           </motion.div>
 
           {/* Main Title & Statement */}
@@ -34,7 +40,8 @@ export default function Hero() {
           >
             {identity.fullName.toUpperCase()}
             <span className="hero-statement">
-              Building intelligent systems. Solving real problems.
+              Building AI Agents, Rag Systems, and LLM Applications for
+              Real-World Impact.
             </span>
           </motion.h1>
 
@@ -123,7 +130,7 @@ export default function Hero() {
           {/* Engineering Tech Tag */}
           <div className="hero-tensor-badge">
             <Terminal size={12} />
-            <span>ViT • RAG • YOLOv8 • PyTorch</span>
+            <span>PYTHON • RAG • LANGGRAPH • LLMs</span>
           </div>
 
           {/* Bottom Card Title & Location Pill */}

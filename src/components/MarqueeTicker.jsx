@@ -1,10 +1,18 @@
-import React from 'react';
+import React from "react";
 
 const tools = [
-  "PyTorch", "Vision Transformers (ViT)", "OpenCV", "YOLOv8",
-  "Hugging Face", "LLM APIs", "RAG Systems", "Scikit-Learn",
-  "Streamlit", "XGBoost", "Random Forest", "NLTK & spaCy",
-  "Pandas & NumPy", "Power BI"
+  "LangGraph",
+  "LangChain",
+  "LLMs",
+  "RAG systems",
+  "FastAPI",
+  "PyTorch",
+  "Vision Transformers (ViT)",
+  "OpenCV",
+  "YOLOv8",
+  "Hugging Face",
+  "Scikit-Learn",
+  "Streamlit",
 ];
 
 export default function MarqueeTicker() {
